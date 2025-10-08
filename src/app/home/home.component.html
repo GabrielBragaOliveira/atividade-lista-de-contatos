@@ -1,0 +1,12 @@
+<label for="username">Nome</label>
+<input type="text" pInputText [(ngModel)]="nome" />
+<br>
+<label for="username">Telefone</label>
+<input type="text" pInputText [(ngModel)]="telefone" />
+<br>
+
+<p *ngIf="nome !== ''"> Nome:{{nome}}</p>
+
+<br>
+
+<p-button [label]="labelNovoContato" (click)="novoContato()" />
